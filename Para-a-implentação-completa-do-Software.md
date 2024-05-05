@@ -1,11 +1,14 @@
 2. Desenvolvimento do Frontend com React:
 
-Criar o projeto React:
+**Criar o projeto React:**
+
 Utilize o Create React App ou seu método preferido para criar um novo projeto React.
 Instale as bibliotecas necessárias para estilização e gerenciamento de estado, como React Bootstrap ou styled-components e Redux ou MobX.
-Criar componentes React:
+
+**Criar componentes React:**
 Crie componentes React para representar as interfaces do usuário do aplicativo, como formulários para inserir dados, gráficos para visualizar dados e tabelas para exibir informações.
 Utilize hooks do React como useState e useEffect para gerenciar o estado e realizar chamadas de API.
+
 **Consumir a API Spring Boot:**
 
 Utilize bibliotecas como Axios ou fetch para fazer chamadas de API para os endpoints REST do backend Spring Boot.
