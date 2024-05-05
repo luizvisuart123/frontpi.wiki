@@ -6,6 +6,7 @@ Utilize o Create React App ou seu método preferido para criar um novo projeto R
 Instale as bibliotecas necessárias para estilização e gerenciamento de estado, como React Bootstrap ou styled-components e Redux ou MobX.
 
 **Criar componentes React:**
+
 Crie componentes React para representar as interfaces do usuário do aplicativo, como formulários para inserir dados, gráficos para visualizar dados e tabelas para exibir informações.
 Utilize hooks do React como useState e useEffect para gerenciar o estado e realizar chamadas de API.
 
